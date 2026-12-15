@@ -1,0 +1,6 @@
+{
+  "name": "Save the King: Playground Rescue",
+  "description": "A golden-hour 3D Indian schoolyard tag and prison-break game for 1P vs AI Bots or 2P Local Split-Screen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
